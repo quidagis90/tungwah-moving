@@ -2263,8 +2263,8 @@
   /* ===== Eyebrows on near-black panels: brighter amber (mid-green panels keep light green for contrast) ===== */
   .slide :is(.eyebrow,.tag-new),.closing-panel :is(.eyebrow,.tag-new),.forward-panel :is(.eyebrow,.tag-new),.git-ai :is(.eyebrow,.tag-new),.cs-share .eyebrow.on-dark,.mt-hero-panel .eyebrow.on-dark,.sv-band-dark .eyebrow,.cta-card .eyebrow.on-card{color:var(--eyebrow-on-dark);}
   .slide :is(.eyebrow,.tag-new)::before,.closing-panel :is(.eyebrow,.tag-new)::before,.forward-panel :is(.eyebrow,.tag-new)::before,.git-ai :is(.eyebrow,.tag-new)::before,.cs-share .eyebrow.on-dark::before,.mt-hero-panel .eyebrow.on-dark::before,.sv-band-dark .eyebrow::before,.cta-card .eyebrow.on-card::before{background:var(--eyebrow-on-dark);}
-  /* Hero steps card on phones: 24px splits the step names */
-  @media (max-width:640px){ .step-row h4{font-size:18px;} }
+  /* Hero steps card: compact titles, not the 24px card-title size */
+  .step-row h4{font-size:18px;line-height:1.3;}
   /* ===== White cards: hairline so they read on the near-white page ===== */
   :where(.phs-tagline,.wtw-card,.crd-tile,.sv-faq-item,.sv-tabs,.sv-card,.sv-mini,.sv-sc-card,.aim-fx-card,.aim-hw,.aim-faq-ico,.aif-card,.qc-card,.office-card,.cs-voice,.mt-guide,.mt-tab,.mt-card,.fq-ico){outline:1px solid var(--line);outline-offset:-1px;}
   :where(.sv-ex-card) :where(.sv-mini){outline:none;}
